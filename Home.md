@@ -2,9 +2,9 @@ Welcome to the Time-Tasker wiki!
 
 # Timer-Tasker Wiki Page
 **Distinction Development Tools & Practice Project**
-\Basic WinForums application
-\Application to record To-Do's and Tasks.
-\This is meant to show CI/CD, using branches etc.
+<br>Basic WinForums application</br>
+<br>Application to record To-Do's and Tasks.</br>
+<br>This is meant to show CI/CD, using branches etc.</br>
 ```
 Stay Tuned for more Updates
 ```
