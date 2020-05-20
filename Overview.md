@@ -43,4 +43,4 @@
 
 ![](./Images/FifthImage.JPG)
 ### Modifying and Delete Tasks
-<br>Tasks can be easily adjusted or deleted. This image displays how to delete the task or change the messages.  </br>
+<br>Tasks can be easily adjusted or deleted. This image displays how to delete the task or change the messages. Another notable issue is portrayed as the plus symbol is below. This needs to be statically set in the buttom right corner</br>
