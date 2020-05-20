@@ -1,1 +1,40 @@
-yhuijok,l;
+### To Implement
+
+```
+- Make add task button be transparent (gray overlay currently exists)
+- Home button
+- Calender View
+- User Accounts View
+```
+
+### Tasks Features
+
+```
+- Add categories to segment tasks
+- Allow completed section
+- Modify checkmark feature
+- Allow fonts/sizing of the dimensions and messages of the task to be modifiable
+```
+
+### Calendar Features
+
+```
+- Track day by day progress
+- Different perspective views (year, month, day)
+- Different formats (listed, or image based)
+- Display progress of goals/progress bar
+```
+
+### User Account 
+
+```
+- Share timetable with another user
+- Login to account
+- Change colour scheme of application
+```
+
+### API extentions
+
+```
+- Link with university time table application (automatically import)
+```
