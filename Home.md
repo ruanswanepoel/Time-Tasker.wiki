@@ -2,7 +2,7 @@
 ```
 Stay Tuned for more Updates
 *last update: 25/05/2020*
-```## 
+```
 
 ## Motivation
 <br>The motivation of the project is to combine a calendar with a task delegator within one application to simplify the lives of students and busy individuals. Consequently, our goal is to bring forth better productivity with individuals’ time to allow for multiple goals to be completed. For example, juggling both the academic life with family life by ensuring both get substantial time to achieve a balanced productive life.</br>
