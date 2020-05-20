@@ -3,7 +3,7 @@
 ```
 
 ## Requirements
-###Initial Plan 
+### Initial Plan 
 ```
 Local android application
 4gb memory
