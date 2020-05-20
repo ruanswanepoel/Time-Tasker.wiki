@@ -5,6 +5,8 @@
 - Home button
 - Calender View
 - User Accounts View
+- Not allow adding a task when the message prompt is empty
+- Cancel adding a message when clicking out of the message box
 ```
 
 ### Tasks Features
