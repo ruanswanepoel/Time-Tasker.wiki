@@ -1,6 +1,7 @@
 ### To Implement
 
 ```
+- LifeCycle management - automatically transition tasks and lists into 'Depricated' over a certain set time
 - Make add task button be transparent (gray overlay currently exists)
 - Home button
 - Calender View
