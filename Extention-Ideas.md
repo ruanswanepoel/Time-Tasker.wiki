@@ -8,6 +8,7 @@
 - Not allow adding a task when the message prompt is empty
 - Cancel adding a message when clicking out of the message box
 - Complete tasks go to complete section before being removed entirely. Set in user options
+- version control for the tasks, view the previous iterations
 ```
 
 ### Tasks Features
