@@ -44,3 +44,8 @@
 ![](./Images/FifthImage.JPG)
 ### Modifying and Delete Tasks
 <br>Tasks can be easily adjusted or deleted. This image displays how to delete the task or change the messages. Another notable issue is portrayed as the plus symbol is below. This needs to be statically set in the buttom right corner</br>
+
+
+## Diagram Overview
+![](./Images/EndGoal3.JPG)
+<br>This UI chart displays the interactions between the program. Indicating what the user can do. Such as updating a task, deleting a task and adding a new task. The allocation of time still needs to be added.  </br>
