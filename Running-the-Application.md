@@ -21,5 +21,15 @@ Launch the exe. Click based application.
 Possible tutorial...
 ```
 
+## Assumptions
+## Constraints
+```
+C# based
+Visual Studio IDE
+Xamarin Forms (Depricated)
+Object Orientated
+Git +/GitHub
+```
+
 
 
