@@ -1,5 +1,5 @@
 # Team and Title Details
-### TEAM 5 LAB: Fri 2:30pm
+## TEAM 5 LAB: Fri 2:30pm
 <table>
 <tr>
 <th>Name</td>
@@ -22,3 +22,15 @@
 <td>Team Member</td>
 </tr>
 </table>
+
+## Overview of Task Application
+### UI
+![](./Images/FirstImage.JPG)
+<br>User begins in the empty screen with the ability to click the hamburger menu for more options, categories, etc or the plus symbol to add more tasks to the page. Currently, the bottom navigational menu needs to be implemented to display other actions that can be conducted by a user. This includes the ability to view user settings and calendar.  </br>
+
+![](./Images/SecondImage.JPG)
+<br>When a user clicks the plus symbol. The following popup will be prompted. From there a user can add a message into the input box and click 'Create'. Otherwise, a user can cancel out of this option by clicking out of the screen. Note, a task can be added without any additional information.</br>
+![](./Images/ThirdImage.JPG)
+![](./Images/FourthImage.JPG)
+![](./Images/FifthImage.JPG)
+![](./Images/ThirdImage.JPG)
