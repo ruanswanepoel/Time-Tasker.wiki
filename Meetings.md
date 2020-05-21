@@ -45,5 +45,12 @@ This meeting was organised by Joshua Piper.
 ### Meeting 7 - 04/05/2020
 <br>We discussed how the program would function and started working on the initial layout. Glazia was tasked for doing the UI. Josh was tasked with taking the Product Owner role left by Nilasari. Thus, documentation, Agile documentation, Toggl, Trello and unit testing was left for him. Ruan was the sole developer to program the application. We left our ways and started creating the program.</br>
 ```
-This meeting was orgaised by Ruan Swanepoel.
+This meeting was organised by Ruan Swanepoel.
+```
+
+### Meeting 8 - 21/05/2020
+<br>Discussed about Glazia creating the icons for the bottom navigation menu. How we will do TDD, who will create one. Blue light for the active tab. I (Josh) will start the user accounts settings etc. 
+</br>
+```
+This meeting was organised by Joshua Piper.
 ```
