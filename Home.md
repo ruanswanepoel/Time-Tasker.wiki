@@ -17,10 +17,10 @@ Stay Tuned for more Updates
 <br>A simple to-do application. Where tasks can be listed, deleted, edited and added. The application will be runnable as a .exe file on a Windows computer</br>
 
 ## Iteration 2
-<br>A multiple list application. Tasks can be added into a list for organisation. Lists can be created, renamed and deleted</br>
+<br>A multiple list application. Tasks can be added into a list for organisation. Lists can be created, renamed and deleted. Tasks can be sorted by date, priority, ascending/descending alphanumerically and date created/modified. </br>
 
 ## Iteration 3
-<br>User settings and preferences will be added. The user can choose their colour themes and hide complete tasks if wanted.</br>
+<br>User settings and preferences will be added. The user can choose their colour themes and hide complete tasks if wanted. Multiple tasks can be selected</br>
 
 ## Iteration 4
 <br>Welcome Splash page with logo and name. Alongside calender and time management-related details</br>
