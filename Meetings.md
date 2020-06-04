@@ -54,3 +54,10 @@ This meeting was organised by Ruan Swanepoel.
 ```
 This meeting was organised by Joshua Piper.
 ```
+
+### Meeting 9 - 04/06/2020
+<br>Final meeting to refine the documents to present the application. Rendering the video to be ready to upload. 
+</br>
+```
+This meeting was organised by  /###/ 
+```
