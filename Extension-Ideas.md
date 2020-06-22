@@ -2,14 +2,14 @@
 
 ```
 - LifeCycle management - automatically transition tasks and lists into 'Depricated' over a certain set time
-- Make add task button be transparent (gray overlay currently exists)
+- Make add task button be transparent (grey overlay currently exists)
 - Home button
-- Calender View
+- Calendar View
 - User Accounts View
 - Not allow adding a task when the message prompt is empty
 - Cancel adding a message when clicking out of the message box
 - Complete tasks go to complete section before being removed entirely. Set in user options
-- version control for the tasks, view the previous iterations
+- Version control for the tasks, view the previous iterations
 ```
 
 ### Tasks Features
@@ -38,7 +38,7 @@
 - Change colour scheme of application
 ```
 
-### API extentions
+### API extensions
 
 ```
 - Link with university time table application (automatically import)
